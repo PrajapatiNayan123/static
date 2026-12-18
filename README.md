@@ -1,2 +1,0 @@
-# static
-a static websites 
